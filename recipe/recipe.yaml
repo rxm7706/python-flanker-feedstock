@@ -9,7 +9,7 @@ package:
   version: ${{ version }}
 
 source:
-  - url: https://pypi.org/packages/source/f/flanker/flanker-${{ version }}.tar.gz
+  - url: https://files.pythonhosted.org/packages/source/f/flanker/flanker-${{ version }}.tar.gz
     sha256: 974418e5b498fd3bcb3859c22e22d26495257f9cf98b744c17f2335aca86e001
 
 build:
@@ -54,5 +54,5 @@ about:
 
 extra:
   recipe-maintainers:
-    - jsmolic
     - rxm7706
+    - jsmolic
